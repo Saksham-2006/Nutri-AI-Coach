@@ -124,10 +124,10 @@ export default function ProfilePage() {
                   )}
                 />
                 
-                {/* Email is typically read-only or handled separately, just showing it if needed, else skip */}
+                {/* Email is read-only */}
                 <div className="space-y-2">
-                  <FormLabel className="text-foreground/80">Email</FormLabel>
-                  <Input value={user?.email || ""} disabled className="bg-muted text-muted-foreground h-12 rounded-xl" />
+                  <label className="text-sm font-medium text-foreground/80" htmlFor="profile-email">Email</label>
+                  <Input id="profile-email" value={user?.email || ""} disabled className="bg-muted text-muted-foreground h-12 rounded-xl" data-testid="input-profile-email" />
                   <p className="text-xs text-muted-foreground">Email cannot be changed.</p>
                 </div>
               </div>
