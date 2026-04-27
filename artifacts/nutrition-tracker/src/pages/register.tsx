@@ -10,7 +10,8 @@ import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { toast } from "sonner";
 import { useQueryClient } from "@tanstack/react-query";
-import { Loader2 } from "lucide-react";
+import { Loader2, Apple } from "lucide-react";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const registerSchema = z.object({
   email: z.string().email("Please enter a valid email address"),
@@ -102,14 +103,17 @@ export default function Register() {
   const isPending = registerMutation.isPending || updateProfileMutation.isPending;
 
   return (
-    <div className="min-h-[100dvh] flex bg-background items-center justify-center p-4 py-12">
-      <div className="w-full max-w-md bg-card p-8 rounded-3xl shadow-sm border border-border">
+    <div className="min-h-[100dvh] flex bg-background items-center justify-center p-4 py-12 relative">
+      <div className="absolute top-4 right-4">
+        <ThemeToggle />
+      </div>
+      <div className="w-full max-w-md bg-card p-8 rounded-xl shadow-sm border border-border">
         <div className="text-center mb-8">
-          <div className="w-12 h-12 bg-primary/20 rounded-2xl mx-auto mb-4 flex items-center justify-center">
-            <span className="text-primary text-2xl font-serif">N</span>
+          <div className="w-10 h-10 bg-foreground rounded-lg mx-auto mb-5 flex items-center justify-center">
+            <Apple className="w-5 h-5 text-background" strokeWidth={2.25} />
           </div>
-          <h1 className="text-3xl font-serif text-foreground tracking-tight">Create Account</h1>
-          <p className="text-muted-foreground mt-2">Start your personalized nutrition journey</p>
+          <h1 className="text-2xl font-semibold text-foreground tracking-tight">Create account</h1>
+          <p className="text-sm text-muted-foreground mt-1.5">Start your personalized nutrition journey</p>
         </div>
 
         <Form {...form}>

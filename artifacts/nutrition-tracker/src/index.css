@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -66,75 +67,77 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* PASTEL THEME: Soft mint, dusty pink, buttercream */
+/* MODERN MINIMAL THEME — neutral palette, single confident accent */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
+  --button-outline: rgba(0,0,0, .08);
+  --badge-outline: rgba(0,0,0, .06);
 
   --opaque-button-border-intensity: -8;
 
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
+  --elevate-1: rgba(0,0,0, .035);
+  --elevate-2: rgba(0,0,0, .06);
 
-  --background: 40 33% 98%; /* soft off-white buttercream */
-  --foreground: 20 14% 20%; /* soft charcoal */
-  --border: 30 15% 90%; /* soft warm grey */
+  /* Surfaces — pure neutrals */
+  --background: 0 0% 100%;            /* pure white */
+  --foreground: 240 10% 8%;           /* near-black, slightly cool */
+  --border: 240 6% 90%;               /* subtle slate-100 */
 
   --card: 0 0% 100%;
-  --card-foreground: 20 14% 20%;
-  --card-border: 30 15% 92%;
+  --card-foreground: 240 10% 8%;
+  --card-border: 240 6% 92%;
 
-  --sidebar: 30 20% 96%;
-  --sidebar-foreground: 20 14% 20%;
-  --sidebar-border: 30 15% 90%;
-  --sidebar-primary: 160 35% 75%;
-  --sidebar-primary-foreground: 160 50% 20%;
-  --sidebar-accent: 0 0% 100%;
-  --sidebar-accent-foreground: 20 14% 20%;
-  --sidebar-ring: 160 35% 75%;
+  --sidebar: 240 8% 98%;              /* off-white sidebar */
+  --sidebar-foreground: 240 10% 8%;
+  --sidebar-border: 240 6% 90%;
+  --sidebar-primary: 240 10% 8%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 240 6% 94%;
+  --sidebar-accent-foreground: 240 10% 8%;
+  --sidebar-ring: 240 10% 30%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 20 14% 20%;
-  --popover-border: 30 15% 92%;
+  --popover-foreground: 240 10% 8%;
+  --popover-border: 240 6% 90%;
 
-  --primary: 160 35% 75%; /* pale mint */
-  --primary-foreground: 160 50% 20%;
+  /* Primary — confident black for true minimalism */
+  --primary: 240 10% 8%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 350 40% 85%; /* dusty pink */
-  --secondary-foreground: 350 50% 30%;
+  --secondary: 240 6% 96%;
+  --secondary-foreground: 240 10% 8%;
 
-  --muted: 30 20% 94%;
-  --muted-foreground: 20 10% 45%;
+  --muted: 240 6% 96%;
+  --muted-foreground: 240 5% 45%;
 
-  --accent: 40 60% 85%; /* peach/butter */
-  --accent-foreground: 40 50% 30%;
+  --accent: 240 6% 94%;
+  --accent-foreground: 240 10% 8%;
 
-  --destructive: 0 50% 85%;
-  --destructive-foreground: 0 60% 30%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
 
-  --input: 30 15% 90%;
-  --ring: 160 35% 75%;
-  
-  /* Pastel chart colors */
-  --chart-1: 160 35% 75%; /* mint */
-  --chart-2: 350 40% 85%; /* pink */
-  --chart-3: 40 60% 85%;  /* peach */
-  --chart-4: 220 40% 85%; /* lavender/blue */
-  --chart-5: 280 30% 85%; /* dusty purple */
+  --input: 240 6% 90%;
+  --ring: 240 10% 30%;
 
-  --app-font-sans: 'Inter', sans-serif;
-  --app-font-serif: Georgia, serif;
-  --app-font-mono: Menlo, monospace;
-  --radius: 1rem;
-  
-  --shadow-2xs: 0px 2px 0px 0px rgba(0,0,0,0.02);
-  --shadow-xs: 0px 2px 0px 0px rgba(0,0,0,0.03);
-  --shadow-sm: 0px 2px 0px 0px rgba(0,0,0,0.02), 0px 1px 2px -1px rgba(0,0,0,0.03);
-  --shadow: 0px 2px 0px 0px rgba(0,0,0,0.02), 0px 1px 2px -1px rgba(0,0,0,0.04);
-  --shadow-md: 0px 2px 0px 0px rgba(0,0,0,0.02), 0px 2px 4px -1px rgba(0,0,0,0.04);
-  --shadow-lg: 0px 2px 0px 0px rgba(0,0,0,0.02), 0px 4px 6px -1px rgba(0,0,0,0.04);
-  --shadow-xl: 0px 2px 0px 0px rgba(0,0,0,0.02), 0px 8px 10px -1px rgba(0,0,0,0.04);
-  --shadow-2xl: 0px 2px 0px 0px rgba(0,0,0,0.02);
+  /* Chart palette — restrained, modern */
+  --chart-1: 240 10% 8%;              /* near-black */
+  --chart-2: 240 5% 55%;              /* slate */
+  --chart-3: 142 65% 38%;             /* emerald */
+  --chart-4: 217 91% 50%;             /* electric blue */
+  --chart-5: 25 95% 53%;              /* warm orange */
+
+  --app-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --app-font-serif: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --app-font-mono: 'SF Mono', 'JetBrains Mono', Menlo, monospace;
+  --radius: 0.625rem;
+
+  --shadow-2xs: 0px 1px 2px 0px rgba(0,0,0,0.04);
+  --shadow-xs: 0px 1px 2px 0px rgba(0,0,0,0.05);
+  --shadow-sm: 0px 1px 2px 0px rgba(0,0,0,0.04), 0px 1px 3px 0px rgba(0,0,0,0.05);
+  --shadow: 0px 1px 3px 0px rgba(0,0,0,0.06), 0px 1px 2px -1px rgba(0,0,0,0.06);
+  --shadow-md: 0px 4px 6px -1px rgba(0,0,0,0.07), 0px 2px 4px -2px rgba(0,0,0,0.05);
+  --shadow-lg: 0px 10px 15px -3px rgba(0,0,0,0.08), 0px 4px 6px -4px rgba(0,0,0,0.05);
+  --shadow-xl: 0px 20px 25px -5px rgba(0,0,0,0.08), 0px 8px 10px -6px rgba(0,0,0,0.05);
+  --shadow-2xl: 0px 25px 50px -12px rgba(0,0,0,0.15);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
@@ -149,67 +152,67 @@
 
 .dark {
   --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
+  --badge-outline: rgba(255,255,255, .06);
 
-  --opaque-button-border-intensity: 9;
+  --opaque-button-border-intensity: 10;
 
   --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-2: rgba(255,255,255, .08);
 
-  /* Deep, soft dark mode */
-  --background: 220 20% 12%;
-  --foreground: 30 20% 90%;
-  --border: 220 15% 20%;
+  /* Deep modern dark — true near-black surfaces */
+  --background: 240 10% 4%;           /* zinc-950 vibe */
+  --foreground: 0 0% 98%;
+  --border: 240 6% 16%;
 
-  --card: 220 20% 14%;
-  --card-foreground: 30 20% 90%;
-  --card-border: 220 15% 22%;
+  --card: 240 10% 7%;
+  --card-foreground: 0 0% 98%;
+  --card-border: 240 6% 18%;
 
-  --sidebar: 220 20% 14%;
-  --sidebar-foreground: 30 20% 90%;
-  --sidebar-border: 220 15% 20%;
-  --sidebar-primary: 160 35% 65%;
-  --sidebar-primary-foreground: 160 50% 15%;
-  --sidebar-accent: 220 15% 20%;
-  --sidebar-accent-foreground: 30 20% 90%;
-  --sidebar-ring: 160 35% 65%;
+  --sidebar: 240 10% 5%;
+  --sidebar-foreground: 0 0% 98%;
+  --sidebar-border: 240 6% 16%;
+  --sidebar-primary: 0 0% 98%;
+  --sidebar-primary-foreground: 240 10% 4%;
+  --sidebar-accent: 240 6% 14%;
+  --sidebar-accent-foreground: 0 0% 98%;
+  --sidebar-ring: 0 0% 70%;
 
-  --popover: 220 20% 14%;
-  --popover-foreground: 30 20% 90%;
-  --popover-border: 220 15% 22%;
+  --popover: 240 10% 7%;
+  --popover-foreground: 0 0% 98%;
+  --popover-border: 240 6% 18%;
 
-  --primary: 160 35% 65%;
-  --primary-foreground: 160 50% 15%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 240 10% 4%;
 
-  --secondary: 350 30% 75%;
-  --secondary-foreground: 350 40% 20%;
+  --secondary: 240 6% 14%;
+  --secondary-foreground: 0 0% 98%;
 
-  --muted: 220 15% 20%;
-  --muted-foreground: 220 10% 65%;
+  --muted: 240 6% 12%;
+  --muted-foreground: 240 5% 60%;
 
-  --accent: 40 40% 75%;
-  --accent-foreground: 40 50% 20%;
+  --accent: 240 6% 14%;
+  --accent-foreground: 0 0% 98%;
 
-  --destructive: 0 40% 70%;
-  --destructive-foreground: 0 50% 20%;
+  --destructive: 0 65% 55%;
+  --destructive-foreground: 0 0% 98%;
 
-  --input: 220 15% 25%;
-  --ring: 160 35% 65%;
-  
-  --chart-1: 160 35% 65%;
-  --chart-2: 350 30% 75%;
-  --chart-3: 40 40% 75%;
-  --chart-4: 220 30% 75%;
-  --chart-5: 280 20% 75%;
+  --input: 240 6% 16%;
+  --ring: 0 0% 70%;
 
-  --shadow-2xs: 0px 2px 0px 0px rgba(0,0,0,0.2);
-  --shadow-xs: 0px 2px 0px 0px rgba(0,0,0,0.3);
-  --shadow-sm: 0px 2px 0px 0px rgba(0,0,0,0.2), 0px 1px 2px -1px rgba(0,0,0,0.3);
-  --shadow: 0px 2px 0px 0px rgba(0,0,0,0.2), 0px 1px 2px -1px rgba(0,0,0,0.4);
-  --shadow-md: 0px 2px 0px 0px rgba(0,0,0,0.2), 0px 2px 4px -1px rgba(0,0,0,0.4);
-  --shadow-lg: 0px 2px 0px 0px rgba(0,0,0,0.2), 0px 4px 6px -1px rgba(0,0,0,0.4);
-  --shadow-xl: 0px 2px 0px 0px rgba(0,0,0,0.2), 0px 8px 10px -1px rgba(0,0,0,0.4);
-  --shadow-2xl: 0px 2px 0px 0px rgba(0,0,0,0.2);
+  --chart-1: 0 0% 98%;
+  --chart-2: 240 5% 60%;
+  --chart-3: 142 60% 55%;
+  --chart-4: 217 91% 65%;
+  --chart-5: 25 95% 65%;
+
+  --shadow-2xs: 0px 1px 2px 0px rgba(0,0,0,0.30);
+  --shadow-xs: 0px 1px 2px 0px rgba(0,0,0,0.35);
+  --shadow-sm: 0px 1px 2px 0px rgba(0,0,0,0.30), 0px 1px 3px 0px rgba(0,0,0,0.40);
+  --shadow: 0px 1px 3px 0px rgba(0,0,0,0.40), 0px 1px 2px -1px rgba(0,0,0,0.40);
+  --shadow-md: 0px 4px 6px -1px rgba(0,0,0,0.45), 0px 2px 4px -2px rgba(0,0,0,0.40);
+  --shadow-lg: 0px 10px 15px -3px rgba(0,0,0,0.50), 0px 4px 6px -4px rgba(0,0,0,0.40);
+  --shadow-xl: 0px 20px 25px -5px rgba(0,0,0,0.55), 0px 8px 10px -6px rgba(0,0,0,0.45);
+  --shadow-2xl: 0px 25px 50px -12px rgba(0,0,0,0.70);
 }
 
 @layer base {
@@ -219,6 +222,13 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    font-feature-settings: "cv11", "ss01", "ss03";
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.025em;
+    font-weight: 600;
   }
 }
 
