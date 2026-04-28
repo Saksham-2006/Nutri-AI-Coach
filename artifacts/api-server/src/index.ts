@@ -1,8 +1,7 @@
+import "./load-env";
 import app from "./app";
 import { logger } from "./lib/logger";
 
-// Default to 8080 for local development. On hosted platforms (Replit, etc.)
-// the PORT env var is set automatically.
 const rawPort = process.env["PORT"] ?? "8080";
 
 const port = Number(rawPort);
